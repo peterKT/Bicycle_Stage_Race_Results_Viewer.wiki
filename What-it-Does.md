@@ -4,30 +4,21 @@ It's actually pretty neat. Instead of seeing results like this:
 
 |Pos  |Name                                   | Country|Team               |Time   |
 |-----|:--------------------------------------|:-------|:------------------|:---------|
+|1.|Christopher Froome  |(GBr)  |Team Sky:	       |38:26:28|
+|2. |Fabio Aru |(Ita) |Astana Pro Team		|0:00:18
+|3. |Romain Bardet |(Fra) |AG2R La Mondiale	        |0:00:51
+|4. |Rigoberto Uran |(Col) |Cannondale-Drapac	|0:00:55
+|5. |Jakob Fuglsang (|Den) |Astana Pro Team	|0:01:37
 
-1.|Christopher Froome  |(GBr)  |Team Sky:	       |38:26:28
-2. Fabio Aru (Ita) Astana Pro Team		0:00:18
-3. Romain Bardet (Fra) AG2R La Mondiale	        0:00:51
-4. Rigoberto Uran (Col) Cannondale-Drapac	0:00:55
-5. Jakob Fuglsang (Den) Astana Pro Team	0:01:37
+You will see something like this:
 
-You will see something like this (but nicer looking):
-
-
-Name                          Country  Team                             Place   Time  Prev   Change    
-1. Christopher Froome		(Gbr)	   TeamSky			1 	38:26:28	1	  0
-2. 
-3. 
-4. 
-5. 
-Name				Country Team			 	Place 	Time 		Prev Change
-
-Fabio Aru			(Ita)	   AstanaProTeam		2 	38:26:46	3	+1
-Romain Bardet		(Fra)	   AG2RLaMondiale		3 	38:27:19	7	+4
-Rigoberto Uran		(Col)	   Cannondale-Drapac		4 	38:27:23	11	+7
-Jakob Fuglsang		(Den)	   AstanaProTeam		5 	38:28:05	15      +10
-Daniel Martin			(Irl)	   Etixx-Quick-Step		6 	38:28:12	4	 -2
-Simon Yates			(GBr)	   Orica-Scott			7 	38:28:30	6	 -1
+|Name                                    |Country |Team                       |Place|Time |Prev |Change |
+|:---------------------------------------|:-------|:--------------------------|:----|:----|:----|:------|
+|Christopher Froome	|(Gbr)	   |TeamSky	|1 	|38:26:28	|1	  |0 |
+|Fabio Aru		|(Ita)	   |AstanaProTeam	|2 	|38:26:46	|3	|+1
+|Romain Bardet		|(Fra)	   |AG2RLaMondiale	|3 	|38:27:19	|7	|+4
+|Rigoberto Uran		|(Col)	   |Cannondale-Drapac	|4 	|38:27:23	|11	|+7
+|Jakob Fuglsang		|(Den)	   |AstanaProTeam	|5 	|38:28:05	|15      |+10
 
 Note the addition of information showing how today's position compares to yesterday's.
 
