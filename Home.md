@@ -1,0 +1,23 @@
+Welcome to the Bicycle_Stage_Race_Results_Viewer wiki!
+
+Followers of professional bicycle racing view sites such as cyclingnews.com to find daily reports on famous stage races like the Giro de Italia and Tour de France. Published results include the finishing position and times of all the rider. A separate list shows the general classification, which aggregates day-to-day results to determine the winner of the overall event.  
+
+Considering there are close to 200 competitors in these events, there's a lot of information. But wouldn't it be interesting to see, in addition, a number for each racer showing the relative change in position on the general classification each day? Such a number would give a quick sense of the rider's movement up or down compared to their fellow racers. Thus rider A, in addition to being reported in, say 31st place on day number four of a 21-day stage race, would also be reported as having moved up nine places from the day before when they had ranked 40th.  
+
+A positive number would show movement forward, a negative number movement backward, and a zero would represent no change in a competitor's standing. 
+
+It turns out, it's possible to do this using a few simple tools (provided here).
+
+create_three_tables.pl
+
+create_results_folder.pl
+
+setup_tables.pl
+
+fix_names.pl.
+
+data_upload.pl
+
+compare_gc.pl
+
+The trick is to capture the information from daily report in such a way that it can be added to a database. Once captured, the data can be queried and displayed as desired. 
