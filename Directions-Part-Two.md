@@ -8,4 +8,4 @@ CUT AND PASTE RESULTS FROM WEB INTO TEXT FILES
 
 Depending on the number of stages, this might take a while. The data entry details will scroll across the screen. 
 
-9. Now that the Web info has been placed in a database, you can get meaningful reports. Just run compare_gc.pl. You will be prompted to select the event along with database credentials. Then just pick which stage you would like to have a report for.
+9. Now that the Web info has been placed in a database, you can get meaningful reports. Just run compare_gc.pl. You will be prompted to select the event along with database credentials. Then just pick which stage you would like to have a report for. You can then view any or all stages. Just keep hitting 'y' for yes when prompted if you want to see more. 
