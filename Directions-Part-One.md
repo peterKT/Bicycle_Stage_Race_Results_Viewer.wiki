@@ -48,15 +48,21 @@ Paste the highlighted text into a LibreOffice Calc spreadsheet. You can widen co
 
 You will prompted to select a field delimiter. The default is a comma. Change this to a tab. The program will search for text strings separated by tabs. You can remove the quote marks from the text delimiter option and leave that blank. Go ahead and finish. Now you need to reopen the file using Calc.
 
-When doing so, you will be presented with a dialog confirming the separator options. Make sure BOTH tabs and space are selected. No commas or anything else. Your formatting then should look like this; notice the big clunky tab separators. If the middle section is scrunched together, separated by normal spaces, the conversion to tab separators didn't work and you'll have to try again.
+When doing so, you will be presented with a dialog confirming the separator options. Make sure BOTH tabs and space are selected. No commas or anything else. Take a look now. If there is a skinny little column on the right with nothing in it DELETE THE COLUMN. It has bad invisible junk in it. Don't delete any column with text in it.
+
+Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. For some reason, this step is needed to finish the file conversion. Otherwise, you don't get a tab-separated file, at least in the version of Calc I have, which is 4.3.
+
+Open one last time, this time with a text editor, not an Office app.
+
+Your formatting then should look like this; notice the big clunky tab separators. If the middle section is scrunched together, separated by normal spaces, the conversion to tab separators didn't work and you'll have to try again.
 
 ||||||||||||||
 |-----|---------|----------|-----|--------|-----|-----|-----|-----|-----|-------|-----|-----|
 |1    |         |Edward |        | Clancy   |       |(GBr)|  	  |JLT     |     |Condor|    | 01:54|
 		
-Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. For some reason, this step is needed to finish the file conversion. Otherwise, you don't get a tab-separated file, at least in the version of Calc I have, which is 4.3.
-
 You will note that some lines have a time at the end of them, others do not. Don't worry. The program knows what to do with these.
+
+What you should look for is any blank lines at the top or bottom that got there by accident. Remove them. Also, you might have chopped off a letter or number at the beginning or end. You can fix those errors now. Save. Your're done!
 
 Copy the file stage1.csv into /tmp/races/race_name (where race_name is the name assigned earlier).
 
