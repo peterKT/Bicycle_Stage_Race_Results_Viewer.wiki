@@ -23,9 +23,9 @@ We will use the helper programs to set up the database. You need to have MySQL i
 You're done. You will want to set up a dedicated directory where you can place the five helper PL scripts. From that point forward, most everything can be done from within that directory.
 
 2. Run create_three_tables.pl
-This will create three empty tables in the races database, one each for riders, countries and teams. Right now, the tables are empty. You will be prompted for the administrator user name and password. 
+That is, open a termnal window, go to the directory where you placed the helper programs, and simply type ./create_three_tables.pl and hit the enter key. (Again, you will need to chmod the files to make them executable, i.e. chmod 744 create_three_tables.pl). This will create three tables in the races database, one each for riders, countries and teams. Right now, the tables are empty. You will be prompted for the administrator user name and password. 
 
-This is a one-time deal and never needs repeating. Future events you choose to include will simply add their participant names, countries and teams to the existing tables (making sure to check first to avoid making duplicate entries). If you try to run this again, you will get an error saying t he tables already exist (no harm done).
+This is a one-time deal and never needs repeating. Future events you choose to include will simply add their participant names, countries and teams to the existing tables (making sure to check first to avoid making duplicate entries). If you try to run this again, you will get an error saying the tables already exist (no harm done).
 
 3. Run create_results_folder.pl
 
@@ -54,9 +54,9 @@ When doing so, you will be presented with a dialog confirming the separator opti
 |-----|---------|----------|-----|--------|-----|-----|-----|-----|-----|-------|-----|-----|
 |1    |         |Edward |        | Clancy   |       |(GBr)|  	  |JLT     |     |Condor|    | 01:54|
 		
-Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. For some reason, this step is needed to finish the file conversion. Otherwise, you don't get a tab-separated file, at least in the version o f Calc I have, which is 4.3.
+Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. For some reason, this step is needed to finish the file conversion. Otherwise, you don't get a tab-separated file, at least in the version of Calc I have, which is 4.3.
 
-You will note that some lines have a time at the end of them, others do not. Don't worry. The program knows what to do with this.
+You will note that some lines have a time at the end of them, others do not. Don't worry. The program knows what to do with these.
 
 Copy the file stage1.csv into /tmp/races/race_name (where race_name is the name assigned earlier).
 
