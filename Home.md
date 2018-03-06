@@ -21,3 +21,5 @@ data_upload.pl
 compare_gc.pl
 
 The trick is to capture the information from daily report in such a way that it can be added to a database. Once captured, the data can be queried and displayed as desired. 
+
+Be advised: while the directions to implement this stuff may seem somewhat complicated at first, it quickly becomes apparent that it is in fact very simple and easy to use.
