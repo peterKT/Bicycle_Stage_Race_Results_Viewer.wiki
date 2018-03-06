@@ -1,0 +1,3 @@
+The biggest problem I encountered developing this otherwise fun-to-do project had to do with handling  diacritics and dashes (not hyphens, the long hyphen character that does not occur on most keyboards). For some reason, any occurrence of these characters throws the formatting of the reports out of whack. So I cobbled together some fudge factors to work around these occurrences. Hopefully they will work on your system too. If not, some of the columns will contain a few lines that are not perfectly aligned. 
+
+For anyone brave enough to look at the source code, please be advised that, while it runs and works perfectly, experts will no doubt find plenty of room for improvement. Any suggestions welcome! Thanks.
