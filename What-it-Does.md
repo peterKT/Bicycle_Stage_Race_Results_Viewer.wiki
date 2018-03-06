@@ -1,4 +1,4 @@
-In a nutshell, what we will be doing here is copy and paste the GC info into a spreadsheet. Then converting the spreadsheet into a comma-separated-value text file which is used to populate a database. Once the database is ready, a small command-line program queries the database and displays the results in a terminal window. 
+In a nutshell, what we will be doing here is copy and paste the GC info into a spreadsheet. Then saving the spreadsheet (without touching the data it contains) into a comma-separated-value text file which is used to populate a database. Once the database is ready, a small command-line program queries the database and displays the results in a terminal window. 
 
 It's actually pretty neat. Instead of seeing results like this:
 
