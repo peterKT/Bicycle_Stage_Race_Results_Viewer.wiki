@@ -50,18 +50,10 @@ You will prompted to select a field delimiter. The default is a comma. Change th
 
 When doing so, you will be presented with a dialog confirming the separator options. Make sure BOTH tabs and space are selected. No commas or anything else. Your formatting then should look like this; notice the big clunky tab separators. If the middle section is scrunched together, separated by normal spaces, the conversion to tab separators didn't work and you'll have to try again.
 
-|----|-------|-----|---------|------|-----|-----|------|------|----------|---|--------|
-|1   |Edward |     | Clancy  |      |(GBr)|  	|JLT   |      |Condor    |   | 0:01:54|		
-
-
-
-	
-|2	|  |Mads	|     | Pedersen	|      |(Den)|     |Trek-Segafredo |     |	0:00:01|				
-|3	|  |Lasse	|     | Norman	|      |Hansen	|     |(Den)|	|Aqua|	|Blue|	|Sport	 	
-|4	|  |Alex	|     | Frame	|      |(NZl)	|     |Trek-Segafredo|	 				
-|5	|  |Anthony|	   | Giacoppo	|      |(Aus)	|     |Bennelong|	|SwissWellness|   |	0:00:02|			
-
-
+||||||||||||||
+|-----|---------|----------|-----|--------|-----|-----|-----|-----|-----|-------|-----|-----|
+|1    |         |Edward |        | Clancy   |       |(GBr)|  	  |JLT     |     |Condor|    | 01:54|
+		
 Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. For some reason, this step is needed to finish the file conversion. Otherwise, you don't get a tab-separated file, at least in the version o f Calc I have, which is 4.3.
 
 You will note that some lines have a time at the end of them, others do not. Don't worry. The program knows what to do with this.
