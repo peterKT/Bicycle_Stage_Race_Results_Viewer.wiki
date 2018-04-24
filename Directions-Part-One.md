@@ -62,7 +62,7 @@ Your formatting then should look like this; notice the big clunky tab separators
 		
 You will note that some lines have a time at the end of them, others do not. Don't worry. The program knows what to do with these.
 
-What you should look for is any blank lines at the top or bottom that got there by accident. Remove them. Also, you might have chopped off a letter or number at the beginning or end. You can fix those errors now. Save. Your're done!
+What you should look for is any blank lines at the top or bottom that got there by accident. Remove them. Also, you might have chopped off a letter or number at the beginning or end. You can fix those errors now. Save. You're done!
 
 Copy the file stage1.csv into /tmp/races/race_name (where race_name is the name assigned earlier).
 
