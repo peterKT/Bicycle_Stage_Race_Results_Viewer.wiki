@@ -50,7 +50,7 @@ You will prompted to select a field delimiter. The default is a comma. Change th
 
 When doing so, you will be presented with a dialog confirming the separator options. Make sure BOTH tabs and space are selected. No commas or anything else. Take a look now. If there is a skinny little column on the right with nothing in it DELETE THE COLUMN. It has bad invisible junk in it. Don't delete any column with text in it.
 
-Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. For some reason, this step is needed to finish the file conversion. Otherwise, you don't get a tab-separated file, at least in the version of Calc I have, which is 4.3.
+Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. This step is needed to finish the file conversion. Otherwise some text strings will have spaces between them, not tabs.
 
 Open one last time, this time with a text editor, not an Office app.
 
