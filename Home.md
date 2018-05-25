@@ -21,3 +21,5 @@ compare_gc.pl
 The trick is to capture the information from daily report in such a way that it can be added to a database. Once captured, the data can be queried and displayed as desired. 
 
 Be advised: while the directions to implement this stuff may seem somewhat complicated at first, it quickly becomes apparent that it is in fact very simple and easy to use.
+
+Version 3.0 (the latest) allows the user to add stage results one day at a a time and see the results as they unfold in real time. Version 2.0 (now deprecated) expected the user to wait until all stages were completed so all result files would be available for processing at the same time, thus limiting the view to a historical review of a completed event.
