@@ -6,7 +6,7 @@ Considering there are close to 200 competitors in these events, there's a lot of
 
 A positive number would show movement forward, a negative number movement backward, and a zero would represent no change in a competitor's standing. 
 
-It turns out, it's possible to do this using a few simple tools (provided here). These are used to set up the results for viewing, running once each. When done, just run compare_gc to display results for any event that has been created.
+It turns out, it's possible to do this using a few simple tools (provided here). Four are used to set up the results for viewing, running once each. When done, just run compare_gc to display results for any event that has been created.
 
 create_three_tables.pl
 
