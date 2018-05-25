@@ -20,7 +20,7 @@ We will use the helper programs to set up the database. You need to have MySQL i
 
      CREATE DATABASE races
 
-You're done. You will want to set up a dedicated directory where you can place the five helper PL scripts. From that point forward, most everything can be done from within that directory.
+You're done. You will want to set up a dedicated directory where you can place the four helper PL scripts (along with the viewer: compare_gc.pl). From that point forward, most everything can be done from within that directory.
 
 2. Run create_three_tables.pl
 That is, open a termnal window, go to the directory where you placed the helper programs, and simply type ./create_three_tables.pl and hit the enter key. (Again, you will need to chmod the files to make them executable, i.e. chmod 744 create_three_tables.pl). This will create three tables in the races database, one each for riders, countries and teams. Right now, the tables are empty. You will be prompted for the administrator user name and password. 
@@ -48,7 +48,7 @@ Paste the highlighted text into a LibreOffice Calc spreadsheet. You can widen co
 
 You will prompted to select a field delimiter. The default is a comma. Change this to a tab. The program will search for text strings separated by tabs. You can remove the quote marks from the text delimiter option and leave that blank. Go ahead and finish. Now you need to reopen the file using Calc.
 
-When doing so, you will be presented with a dialog confirming the separator options. Make sure BOTH tabs and space are selected. No commas or anything else. Take a look now. If there is a skinny little column on the right with nothing in it DELETE THE COLUMN. It has bad invisible junk in it. Don't delete any column with text in it.
+When doing so, you will be presented with a dialog confirming the separator options. Make sure BOTH tabs and space are selected. No commas or anything else. Take a look now. If there is a skinny little column on the right with nothing in it DELETE THE COLUMN. It has bad invisible junk in it. Don't delete any column with text in it. For some stages this column may contain only one or two entries so be careful. Only delete the column that looks perfectly empty.
 
 Again, save as a CSV file. You will be asked if you want to overwrite the file. Say yes. This step is needed to finish the file conversion. Otherwise some text strings will have spaces between them, not tabs.
 
