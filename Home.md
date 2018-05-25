@@ -14,8 +14,6 @@ create_results_folder.pl
 
 setup_tables.pl
 
-fix_names.pl.
-
 data_upload.pl
 
 compare_gc.pl
