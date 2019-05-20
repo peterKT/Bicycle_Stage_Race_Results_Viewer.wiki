@@ -71,9 +71,9 @@ After stage1.csv is used to set up the database with rider information, it will 
 5. Run setup_tables.pl
 Now that you have file stage1.csv stored in /tmp/races/race_name, this little program will grab everything needed to populate the base tables: riders, countries, teams. In doing so it will create a bunch of text files in the /tmp/races directory. 
 
-A file called new_correct_names.txt represents the first iteration of each rider name and will be used to create a “dictionary” to standardize the spelling of these names. This step needs to be taken because the spelling of names can easily change from report to report, causing problems. 
+A file called new_names.txt represents the first iteration of each rider name and will be used to create a “dictionary” to standardize the spelling of these names. This step needs to be taken because the spelling of names can easily change from report to report, causing problems. 
 
-new_correct_names.txt will be used later by fix_names.pl to (automatically) rip through all stage result files and adjust the spelling so it is uniform. If a name is misspelled or otherwise mutilated in the stage one report, it will nonetheless be used in all subsequent stages.
+new_names.txt will be used later to (automatically) rip through all stage result files and adjust the spelling so it is uniform. If a name is misspelled or otherwise mutilated in the stage one report, it will nonetheless be used in all subsequent stages.
 
 If everything is good, you will find a file upload.txt that contains three numbers for each entry: rider ID, country ID and team ID. If any line does not contain three numbers, there is still an error that needs to be fixed. If so, you can always re-run setup_tables.pl. Delete all the temporary text files in /tmp/races first, except for the one holding the race name.
 
