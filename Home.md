@@ -6,7 +6,7 @@ Considering there are close to 200 competitors in these events, there's a lot of
 
 A positive number would show movement forward, a negative number movement backward, and a zero would represent no change in a competitor's standing. 
 
-It turns out, it's possible to do this using a few simple tools (provided here). Four are used to set up the results for viewing, running once each. When done, just run compare_gc to display results for any event that has been created.
+It turns out, it's possible to do this using a few simple tools (provided here). Three are used to set up the results for viewing. A fourth handles data entry and is run whenever new information is available. Finally, compare_gc displays results for any event that has been created.
 
 create_three_tables.pl
 
@@ -22,4 +22,4 @@ The trick is to capture the information from daily report in such a way that it 
 
 Be advised: while the directions to implement this stuff may seem somewhat complicated at first, it quickly becomes apparent that it is in fact very simple and easy to use.
 
-Version 3.0 (the latest) allows the user to add stage results one day at a a time and see the results as they unfold in real time. Version 2.0 (now deprecated) expected the user to wait until all stages were completed so all result files would be available for processing at the same time, thus limiting the view to a historical review of a completed event.
+Version 4.0 (the latest and only one included here) allows the user to add stage results one day at a a time and see the results as they unfold in real time. Version 2.0 (now deprecated) expected the user to wait until all stages were completed so all result files would be available for processing at the same time, thus limiting the view to a historical review of a completed event. Version 3.0 corrected some errors. Version 4.0 corrected some more minor errors.
