@@ -24,6 +24,6 @@ Note the addition of information showing how today's position compares to yester
 
 You will also get an option to display the results sorted according to relative movement, i.e. with the riders moving up the most at the top. Numbers with a plus will be highlighted in green on your screen and negative numbers in red. 
 
-This is all designed for anyone running a Linux distribution and the tools are run in a terminal window, where the results are also displayed. You need to have Perl installed along with MySQL and LibreOffice. Plus the six little command-line helper programs that should be downloaded (they don't install; they just run). 
+This is all designed for anyone running a Linux distribution and the tools are run in a terminal window, where the results are also displayed. You need to have Perl installed along with MySQL and LibreOffice. Plus the five little command-line helper programs that should be downloaded (they don't install; they just run). 
 
 I would suggest placing them together in their own folder.  Make sure they are executable, i.e. chmod 766 filename.pl. Also, make sure MySQL can SELECT INTO OUTFILE using the /tmp directory for its output. Sometimes its settings need to be fiddled with to get it to do that.
