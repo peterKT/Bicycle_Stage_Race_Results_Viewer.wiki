@@ -75,10 +75,12 @@ A file called new_names.txt represents the first iteration of each rider name an
 
 new_names.txt will be used later to (automatically) rip through all stage result files and adjust the spelling so it is uniform. If a name is misspelled or otherwise mutilated in the stage one report, it will nonetheless be used in all subsequent stages.
 
-If everything is good, you will find a file upload.txt that contains three numbers for each entry: rider ID, country ID and team ID. If any line does not contain three numbers, there is still an error that needs to be fixed. If so, you can always re-run setup_tables.pl. Delete all the temporary text files in /tmp/races first, except for the one holding the race name.
+If everything is good, you will find a file upload.txt that contains three numbers for each entry: rider ID, country ID and team ID. If any line does not contain three numbers, there is still an error that needs to be fixed. If so, you can always re-run setup_tables.pl. Delete all the temporary text files in /tmp/races first, except for the one holding the race name. Also, delete the race table in MySQL. The command is DROP table name_of_table (i.e. 2018_Vuelta). If you don't delete the table, the  setup_tables script will fail to run because it will find a table has already been created.
 
 This probably sounds more complicated than it is. In then end, you will have a fully populated database without having to do any tedious data entry!
 
 In the event you get a “fix and re-run me” error, note the problem and fix it. Probably something minor like a country being expressed in ALL CAPS when it needs to be upper/lower, i.e. Swi not SWI. In any event, the nature of problem and the line number in the stage result file will be indicated.
 
-Just delete the temporary files first before re-running, otherwise you get some errors. The only text file in /tmp/races should be race_name.txt prior to running setup_tables.pl
+Just delete the temporary files first before re-running, otherwise you get some errors. The only text file in /tmp/races should be race_name.txt prior to running setup_tables.pl. Likewise, delete the race table from MySQL. 
+
+Again, in case you need to re-run setup_tables.pl, delete all text files in the /tmp/races folder except the file titled race_name.txt. Then go into MySQL and delete the table with this same race name.
